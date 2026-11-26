@@ -1,13 +1,58 @@
 nvidia/nemotron-3.5-super-vl:free
 
-Request used to write the script:
-PASTE YOUR REQUEST TEXT HERE
+Why this model: FILL_IN
 
-Request used to write the script:
-PASTE YOUR REQUEST TEXT HERE
+## Request used to write scripts/extract_agreements.py
 
-Request used to write the script:
-PASTE YOUR REQUEST TEXT HERE
+FILL_IN
 
-Request used to write the script:
-PASTE YOUR REQUEST TEXT HERE
+## Output of the full 40-agreement run
+
+    [1/40] AGR-2026-001: valid (cached)
+    [2/40] AGR-2026-002: valid (cached)
+    [3/40] AGR-2026-003: valid (cached)
+    [4/40] AGR-2026-004: valid (cached)
+    [5/40] AGR-2026-005: valid (cached)
+    [6/40] AGR-2026-006: valid (cached)
+    [7/40] AGR-2026-007: valid (cached)
+    [8/40] AGR-2026-008: valid (cached)
+    [9/40] AGR-2026-009: valid (cached)
+    [10/40] AGR-2026-010: valid (cached)
+    [11/40] AGR-2026-011: valid
+    [12/40] AGR-2026-012: valid
+    [13/40] AGR-2026-013: valid
+    [14/40] AGR-2026-014: valid
+    [15/40] AGR-2026-015: valid
+    [16/40] AGR-2026-016: valid
+    [17/40] AGR-2026-017: valid
+    [18/40] AGR-2026-018: valid
+    [19/40] AGR-2026-019: valid
+    [20/40] AGR-2026-020: valid
+    [21/40] AGR-2026-021: valid
+    [22/40] AGR-2026-022: valid
+    [23/40] AGR-2026-023: valid
+    [24/40] AGR-2026-024: valid
+    [25/40] AGR-2026-025: valid
+    [26/40] AGR-2026-026: valid
+    [27/40] AGR-2026-027: valid
+    [28/40] AGR-2026-028: valid
+    [29/40] AGR-2026-029: valid
+    [30/40] AGR-2026-030: valid
+    [31/40] AGR-2026-031: valid
+    [32/40] AGR-2026-032: valid
+    [33/40] AGR-2026-033: valid
+    [34/40] AGR-2026-034: valid
+    [35/40] AGR-2026-035: valid
+    [36/40] AGR-2026-036: valid
+    [37/40] AGR-2026-037: valid
+    [38/40] AGR-2026-038: valid
+    [39/40] AGR-2026-039: valid
+    [40/40] AGR-2026-040: valid
+
+    40 of 40 rows passed the LoanTerms model.
+    0 row(s) have quotes not found verbatim; 10 have model notes to review.
+    Saved: /Users/sairoshinik/JPMorgan_loan_setup_tool/output/extracted_loans.csv
+
+## What I changed from Claude Code's first output
+
+FILL_IN
