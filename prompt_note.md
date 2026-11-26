@@ -1,6 +1,29 @@
 nvidia/nemotron-3.5-super-vl:free
 
-Why this model: FILL_IN
+Why this model: It's free on OpenRouter, and its context window fits a full agreement_text plus the long system prompt in one call.
+
+## Request used to write scripts/extract_agreements.py
+
+Write a Python script that reads all 40 rows of jpm_new_credit_agreements_jul_nov_2026.csv. Send each agreement_text to the free OpenRouter model whose id is in prompt_note.md, using OPENROUTER_API_KEY from .env. Use my loan field rules and my Pydantic loan model from the last stage.
+
+Pull the borrower, the commitment or principal amount, the maturity date, the Applicable Margin as a flat rate or full pricing grid, max leverage and min interest coverage. Watch for these:
+- Terms can go by other names, like Company, Applicable Rate or Termination Date.
+- Amounts can be figures, words plus figures, or in millions.
+- Maturity can be an anniversary of the Closing Date, so work out the date.
+- Margins can be flat, a leverage grid, percents, or split by loan type.
+- Clauses can come in any order.
+- When a later section replaces a pricing level, use the replaced rate.
+- Take the borrower name from the text, not the title.
+
+Save one loan row per agreement_id with a source quote from the text for each field. Don't run it yet.
+
+## Output of the full 40-agreement run
+
+(keep the printout that's already in your file here)
+
+## What I changed from Claude Code's first output
+
+I had the model return the closing date and months for anniversary maturities so the code works out the date instead of the model. I also added a check that flags any quote not found word for word in the agreement text.
 
 ## Request used to write scripts/extract_agreements.py
 
